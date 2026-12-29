@@ -5,6 +5,7 @@ Facebook Marketplace moved to the [personal Pack](https://github.com/halloffamer
 
 | Skill | Use |
 |---|---|
+| `catchup` | Remind you what a thread was doing when you return to it (run it by name) |
 | `council` | Multi-model council for a critical decision, in any harness (run it by name) |
 | `fleet` | Read Belt drift and guide an owner through updates, Machine setup and recovery |
 | `fresh-context` | Wrap up a session so a fresh one can resume from files alone |
@@ -16,7 +17,7 @@ Facebook Marketplace moved to the [personal Pack](https://github.com/halloffamer
 Fleet Machines use the skills CLI for Claude Code, Codex and Antigravity CLI:
 
 ```sh
-skills add halloffamer11/skills -g -y -s council fleet fresh-context skillsmith toolsmith -a claude-code codex antigravity-cli
+skills add halloffamer11/skills -g -y -s catchup council fleet fresh-context skillsmith toolsmith -a claude-code codex antigravity-cli
 ```
 
 Existing plugin installations use the marketplace name `halloffamer11` and plugin

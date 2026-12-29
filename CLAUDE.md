@@ -1,6 +1,6 @@
 # Skills
 
-The public core Pack holds council, fleet, fresh-context, skillsmith and toolsmith.
+The public core Pack holds catchup, council, fleet, fresh-context, skillsmith and toolsmith.
 The personal Pack lives in `halloffamer11/skills-personal`. External skills are
 installed from upstream. Fleet Machines use the skills CLI for all three Harnesses.
 The repo also serves existing plugin installations. See `README.md`.

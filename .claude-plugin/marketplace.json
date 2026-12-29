@@ -10,7 +10,7 @@
     {
       "name": "personal",
       "source": "./",
-      "description": "Core Pack skills: council, fleet, fresh-context, skillsmith and toolsmith.",
+      "description": "Core Pack skills: catchup, council, fleet, fresh-context, skillsmith and toolsmith.",
       "category": "productivity"
     }
   ]
